@@ -1,0 +1,32 @@
+[
+  {
+    "@type": "room",
+    "id": "hz_1",
+    "iconId": "icon_room_bedroom",
+    "name": "Bedroom",
+    "extProperties": {
+      "humidity": "59.41"
+    }
+  },
+  {
+    "@type": "room",
+    "id": "hz_4",
+    "iconId": "icon_room_terrace",
+    "name": "Terrace"
+  },
+  {
+    "@type": "room",
+    "id": "hz_2",
+    "iconId": "icon_room_toilet",
+    "name": "Bathroom"
+  },
+  {
+    "@type": "room",
+    "id": "hz_3",
+    "iconId": "icon_room_living_room",
+    "name": "Living room",
+    "extProperties": {
+      "humidity": "52.28"
+    }
+  }
+]

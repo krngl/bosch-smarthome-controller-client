@@ -1,0 +1,1076 @@
+[
+  {
+    "@type": "DeviceServiceData",
+    "id": "ShutterContact",
+    "deviceId": "hdm:ZigBee:00000000a11ce001",
+    "state": {
+      "@type": "shutterContactState",
+      "value": "CLOSED"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce001/services/ShutterContact"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce001",
+    "path": "/devices/hdm:ZigBee:00000000a11ce001/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Bypass",
+    "deviceId": "hdm:ZigBee:00000000a11ce001",
+    "state": {
+      "@type": "bypassState",
+      "state": "BYPASS_INACTIVE",
+      "configuration": {
+        "enabled": true,
+        "timeout": 5,
+        "infinite": false
+      }
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce001/services/Bypass"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "CommunicationQuality",
+    "deviceId": "hdm:ZigBee:00000000a11ce001",
+    "state": {
+      "@type": "communicationQualityState",
+      "quality": "GOOD"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce001/services/CommunicationQuality"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 28.5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Thermostat",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+    "state": {
+      "@type": "childLockState",
+      "childLock": "OFF"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/Thermostat"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "SilentMode",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+    "state": {
+      "@type": "silentModeState",
+      "mode": "MODE_SILENT"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/SilentMode"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ValveTappet",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+    "state": {
+      "@type": "valveTappetState",
+      "value": "VALVE_ADAPTION_SUCCESSFUL",
+      "position": 0,
+      "automaticHydraulicBalanceActive": false,
+      "thresholdForIgnoringValve": 5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/ValveTappet"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureOffset",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+    "state": {
+      "@type": "temperatureOffsetState",
+      "offset": -2.0,
+      "stepSize": 0.1,
+      "minOffset": -3.5,
+      "maxOffset": 3.5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/TemperatureOffset"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+    "state": {
+      "@type": "linkingState"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/Linking"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 29.0
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE003/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+    "state": {
+      "@type": "linkingState"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE003/services/Linking"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "SilentMode",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+    "state": {
+      "@type": "silentModeState",
+      "mode": "MODE_SILENT"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE003/services/SilentMode"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ValveTappet",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+    "state": {
+      "@type": "valveTappetState",
+      "value": "VALVE_ADAPTION_SUCCESSFUL",
+      "position": 0,
+      "automaticHydraulicBalanceActive": false,
+      "thresholdForIgnoringValve": 5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE003/services/ValveTappet"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE003/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureOffset",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+    "state": {
+      "@type": "temperatureOffsetState",
+      "offset": -1.7,
+      "stepSize": 0.1,
+      "minOffset": -3.5,
+      "maxOffset": 3.5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE003/services/TemperatureOffset"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Thermostat",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+    "state": {
+      "@type": "childLockState",
+      "childLock": "OFF"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE003/services/Thermostat"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevelConfiguration",
+    "deviceId": "roomClimateControl_hz_1",
+    "state": {
+      "@type": "temperatureLevelConfigurationState",
+      "sensors": [
+        {
+          "deviceId": "hdm:ZigBee:00000000a11ce005",
+          "active": true
+        },
+        {
+          "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002",
+          "active": true
+        }
+      ]
+    },
+    "path": "/devices/roomClimateControl_hz_1/services/TemperatureLevelConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ThermostatSupportedControlMode",
+    "deviceId": "roomClimateControl_hz_1",
+    "state": {
+      "@type": "thermostatSupportedControlModeState",
+      "supportedControlModes": ["HEATING", "OFF"]
+    },
+    "path": "/devices/roomClimateControl_hz_1/services/ThermostatSupportedControlMode"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "RoomClimateControl",
+    "deviceId": "roomClimateControl_hz_1",
+    "state": {
+      "@type": "climateControlState",
+      "operationMode": "AUTOMATIC",
+      "setpointTemperature": 20.0,
+      "ventilationMode": false,
+      "low": false,
+      "boostMode": false,
+      "summerMode": false,
+      "supportsBoostMode": true,
+      "roomControlMode": "HEATING",
+      "activeScheduleId": "00000000-0000-4000-8000-000000000001",
+      "setPointTemperatureOffset": 0.0,
+      "isSetPointTemperatureOffsetActive": false,
+      "setPointTemperatureOffsetActiveValue": 0.0,
+      "hasDemand": false,
+      "away": false
+    },
+    "operations": [
+      "endVentilation",
+      "endAwayMode",
+      "incrementSetpointTemperature",
+      "startAwayMode",
+      "decrementSetpointTemperature",
+      "endCustomDuration",
+      "startCustomDuration"
+    ],
+    "faults": {
+      "entries": [
+        {
+          "type": "DEVICE_UNAVAILABLE",
+          "category": "WARNING",
+          "source": {
+            "rootDeviceId": "00-00-5e-00-53-01",
+            "deviceId": "hdm:ZigBee:00000000a11ce005",
+            "deviceServiceId": "NONE"
+          }
+        }
+      ]
+    },
+    "path": "/devices/roomClimateControl_hz_1/services/RoomClimateControl"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "roomClimateControl_hz_1",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 28.5
+    },
+    "path": "/devices/roomClimateControl_hz_1/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevelConfiguration",
+    "deviceId": "roomClimateControl_hz_3",
+    "state": {
+      "@type": "temperatureLevelConfigurationState",
+      "sensors": [
+        {
+          "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+          "active": true
+        },
+        {
+          "deviceId": "hdm:ZigBee:00000000a11ce004",
+          "active": false
+        },
+        {
+          "deviceId": "hdm:ZigBee:00000000a11ce009",
+          "active": true
+        },
+        {
+          "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003",
+          "active": true
+        }
+      ]
+    },
+    "path": "/devices/roomClimateControl_hz_3/services/TemperatureLevelConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ThermostatSupportedControlMode",
+    "deviceId": "roomClimateControl_hz_3",
+    "state": {
+      "@type": "thermostatSupportedControlModeState",
+      "supportedControlModes": ["HEATING", "OFF"]
+    },
+    "path": "/devices/roomClimateControl_hz_3/services/ThermostatSupportedControlMode"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "RoomClimateControl",
+    "deviceId": "roomClimateControl_hz_3",
+    "state": {
+      "@type": "climateControlState",
+      "operationMode": "AUTOMATIC",
+      "setpointTemperature": 21.0,
+      "ventilationMode": false,
+      "low": false,
+      "boostMode": false,
+      "summerMode": false,
+      "supportsBoostMode": true,
+      "roomControlMode": "HEATING",
+      "activeScheduleId": "00000000-0000-4000-8000-000000000001",
+      "setPointTemperatureOffset": 0.0,
+      "isSetPointTemperatureOffsetActive": false,
+      "setPointTemperatureOffsetActiveValue": 0.0,
+      "nextSetPointTemperatureChange": "2026-12-06T21:00:00Z",
+      "nextChange": {
+        "nextSetpointTemperature": 20.0,
+        "nextOperationMode": "AUTOMATIC",
+        "nextSetPointTemperatureChange": "2026-12-06T21:00:00Z"
+      },
+      "hasDemand": false,
+      "away": false
+    },
+    "operations": [
+      "endVentilation",
+      "endAwayMode",
+      "incrementSetpointTemperature",
+      "startAwayMode",
+      "decrementSetpointTemperature",
+      "endCustomDuration",
+      "startCustomDuration"
+    ],
+    "path": "/devices/roomClimateControl_hz_3/services/RoomClimateControl"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "roomClimateControl_hz_3",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 25.6
+    },
+    "path": "/devices/roomClimateControl_hz_3/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "CommunicationQuality",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "communicationQualityState",
+      "quality": "UNKNOWN"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/CommunicationQuality"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "DisplayDirection",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "displayDirectionState",
+      "direction": "NORMAL"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/DisplayDirection"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureOffset",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "temperatureOffsetState",
+      "offset": 0.0,
+      "stepSize": 0.1,
+      "minOffset": -5.0,
+      "maxOffset": 5.0
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/TemperatureOffset"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "DisplayConfiguration",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "displayConfigurationState",
+      "displayBrightness": 70,
+      "displayBrightnessMax": 100,
+      "displayBrightnessMin": 10,
+      "displayBrightnessStepSize": 10,
+      "displayOnTime": 10,
+      "displayOnTimeMax": 30,
+      "displayOnTimeMin": 5,
+      "displayOnTimeStepSize": 5
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/DisplayConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ValveTappet",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "valveTappetState",
+      "value": "VALVE_ADAPTION_SUCCESSFUL",
+      "position": 0,
+      "automaticHydraulicBalanceActive": false,
+      "thresholdForIgnoringValve": 5
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/ValveTappet"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "DisplayedTemperatureConfiguration",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "displayedTemperatureConfigurationState",
+      "displayedTemperature": "MEASURED"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/DisplayedTemperatureConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Thermostat",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "childLockState",
+      "childLock": "OFF"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/Thermostat"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 24.6
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "deviceId": "hdm:ZigBee:00000000a11ce004",
+    "state": {
+      "@type": "linkingState",
+      "links": [
+        {
+          "state": "CREATED",
+          "profile": "HEATING_ROOM_CONTROL",
+          "from": "hdm:ZigBee:00000000a11ce004",
+          "to": "hdm:ZigBee:00000000a11ce009"
+        }
+      ]
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/Linking"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Thermostat",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/Thermostat"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "HumidityLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/HumidityLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TerminalConfiguration",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/TerminalConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "DisplayConfiguration",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/DisplayConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureOffset",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/TemperatureOffset"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "CommunicationQuality",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "state": {
+      "@type": "communicationQualityState",
+      "quality": "UNKNOWN"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/CommunicationQuality"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "deviceId": "hdm:ZigBee:00000000a11ce005",
+    "state": {
+      "@type": "linkingState"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce005/services/Linking"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce006",
+    "path": "/devices/hdm:ZigBee:00000000a11ce006/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "CommunicationQuality",
+    "deviceId": "hdm:ZigBee:00000000a11ce006",
+    "state": {
+      "@type": "communicationQualityState",
+      "quality": "NORMAL"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce006/services/CommunicationQuality"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Bypass",
+    "deviceId": "hdm:ZigBee:00000000a11ce006",
+    "state": {
+      "@type": "bypassState",
+      "state": "BYPASS_INACTIVE",
+      "configuration": {
+        "enabled": true,
+        "timeout": 5,
+        "infinite": false
+      }
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce006/services/Bypass"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ShutterContact",
+    "deviceId": "hdm:ZigBee:00000000a11ce006",
+    "state": {
+      "@type": "shutterContactState",
+      "value": "CLOSED"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce006/services/ShutterContact"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevelConfiguration",
+    "deviceId": "roomClimateControl_hz_2",
+    "state": {
+      "@type": "temperatureLevelConfigurationState",
+      "sensors": [
+        {
+          "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+          "active": true
+        }
+      ]
+    },
+    "path": "/devices/roomClimateControl_hz_2/services/TemperatureLevelConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ThermostatSupportedControlMode",
+    "deviceId": "roomClimateControl_hz_2",
+    "state": {
+      "@type": "thermostatSupportedControlModeState",
+      "supportedControlModes": ["HEATING", "OFF"]
+    },
+    "path": "/devices/roomClimateControl_hz_2/services/ThermostatSupportedControlMode"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "RoomClimateControl",
+    "deviceId": "roomClimateControl_hz_2",
+    "state": {
+      "@type": "climateControlState",
+      "operationMode": "AUTOMATIC",
+      "setpointTemperature": 17.0,
+      "ventilationMode": false,
+      "low": false,
+      "boostMode": false,
+      "summerMode": false,
+      "supportsBoostMode": true,
+      "roomControlMode": "HEATING",
+      "activeScheduleId": "00000000-0000-4000-8000-000000000001",
+      "setPointTemperatureOffset": 0.0,
+      "isSetPointTemperatureOffsetActive": false,
+      "setPointTemperatureOffsetActiveValue": 0.0,
+      "nextSetPointTemperatureChange": "2026-12-07T06:00:00Z",
+      "nextChange": {
+        "nextSetpointTemperature": 20.0,
+        "nextOperationMode": "AUTOMATIC",
+        "nextSetPointTemperatureChange": "2026-12-07T06:00:00Z"
+      },
+      "hasDemand": false,
+      "away": false
+    },
+    "operations": [
+      "endVentilation",
+      "endAwayMode",
+      "incrementSetpointTemperature",
+      "startAwayMode",
+      "decrementSetpointTemperature",
+      "endCustomDuration",
+      "startCustomDuration"
+    ],
+    "path": "/devices/roomClimateControl_hz_2/services/RoomClimateControl"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "roomClimateControl_hz_2",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 20.5
+    },
+    "path": "/devices/roomClimateControl_hz_2/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "CommunicationQuality",
+    "deviceId": "hdm:ZigBee:00000000a11ce007",
+    "state": {
+      "@type": "communicationQualityState",
+      "quality": "UNKNOWN"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce007/services/CommunicationQuality"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "PowerMeter",
+    "deviceId": "hdm:ZigBee:00000000a11ce007",
+    "state": {
+      "@type": "powerMeterState",
+      "powerConsumption": 13.0,
+      "energyConsumption": 93730.0,
+      "energyConsumptionStartDate": "2026-10-28T21:39:25Z"
+    },
+    "operations": ["resetEnergySummation"],
+    "path": "/devices/hdm:ZigBee:00000000a11ce007/services/PowerMeter"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "PowerSwitch",
+    "deviceId": "hdm:ZigBee:00000000a11ce007",
+    "state": {
+      "@type": "powerSwitchState",
+      "switchState": "ON",
+      "automaticPowerOffTime": 0
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce007/services/PowerSwitch"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "PowerSwitchConfiguration",
+    "deviceId": "hdm:ZigBee:00000000a11ce007",
+    "state": {
+      "@type": "powerSwitchConfigurationState",
+      "stateAfterPowerOutage": "OFF",
+      "supportedStatesAfterPowerOutage": ["LAST_STATE", "OFF", "ON"]
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce007/services/PowerSwitchConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "PowerSwitchProgram",
+    "deviceId": "hdm:ZigBee:00000000a11ce007",
+    "state": {
+      "@type": "powerSwitchProgramState",
+      "operationMode": "MANUAL",
+      "schedule": {
+        "profiles": [
+          {
+            "day": "MONDAY",
+            "switchPoints": [
+              {
+                "startTimeMinutes": 0,
+                "value": {
+                  "@type": "switchStateSwitchPointValue",
+                  "switchState": "OFF"
+                }
+              }
+            ]
+          },
+          {
+            "day": "TUESDAY",
+            "switchPoints": [
+              {
+                "startTimeMinutes": 0,
+                "value": {
+                  "@type": "switchStateSwitchPointValue",
+                  "switchState": "OFF"
+                }
+              }
+            ]
+          },
+          {
+            "day": "WEDNESDAY",
+            "switchPoints": [
+              {
+                "startTimeMinutes": 0,
+                "value": {
+                  "@type": "switchStateSwitchPointValue",
+                  "switchState": "OFF"
+                }
+              }
+            ]
+          },
+          {
+            "day": "THURSDAY",
+            "switchPoints": [
+              {
+                "startTimeMinutes": 0,
+                "value": {
+                  "@type": "switchStateSwitchPointValue",
+                  "switchState": "OFF"
+                }
+              }
+            ]
+          },
+          {
+            "day": "FRIDAY",
+            "switchPoints": [
+              {
+                "startTimeMinutes": 0,
+                "value": {
+                  "@type": "switchStateSwitchPointValue",
+                  "switchState": "OFF"
+                }
+              }
+            ]
+          },
+          {
+            "day": "SATURDAY",
+            "switchPoints": [
+              {
+                "startTimeMinutes": 0,
+                "value": {
+                  "@type": "switchStateSwitchPointValue",
+                  "switchState": "OFF"
+                }
+              }
+            ]
+          },
+          {
+            "day": "SUNDAY",
+            "switchPoints": [
+              {
+                "startTimeMinutes": 0,
+                "value": {
+                  "@type": "switchStateSwitchPointValue",
+                  "switchState": "OFF"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "temporaryTurnOnActive": false
+    },
+    "operations": ["cancelTurnOnTemporarily", "turnOnTemporarily"],
+    "path": "/devices/hdm:ZigBee:00000000a11ce007/services/PowerSwitchProgram"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce008",
+    "path": "/devices/hdm:ZigBee:00000000a11ce008/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "CommunicationQuality",
+    "deviceId": "hdm:ZigBee:00000000a11ce008",
+    "state": {
+      "@type": "communicationQualityState",
+      "quality": "UNKNOWN"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce008/services/CommunicationQuality"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Bypass",
+    "deviceId": "hdm:ZigBee:00000000a11ce008",
+    "state": {
+      "@type": "bypassState",
+      "state": "UNKNOWN",
+      "configuration": {
+        "infinite": false
+      }
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce008/services/Bypass"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ShutterContact",
+    "deviceId": "hdm:ZigBee:00000000a11ce008",
+    "state": {
+      "@type": "shutterContactState",
+      "value": "CLOSED"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce008/services/ShutterContact"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TerminalConfiguration",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "terminalConfigurationState",
+      "type": "NOT_CONNECTED",
+      "supportedTypes": ["FLOOR_SENSOR_DISPLAYED", "NOT_CONNECTED", "FLOOR_SENSOR_DISPLAYED_AND_USED_FOR_REGULATION"]
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/TerminalConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "CommunicationQuality",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "communicationQualityState",
+      "quality": "UNKNOWN"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/CommunicationQuality"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "HumidityLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "humidityLevelState",
+      "humidity": 51.77
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/HumidityLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "DisplayConfiguration",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "displayConfigurationState",
+      "displayBrightness": 70,
+      "displayBrightnessMax": 100,
+      "displayBrightnessMin": 10,
+      "displayBrightnessStepSize": 10,
+      "displayOnTime": 30,
+      "displayOnTimeMax": 30,
+      "displayOnTimeMin": 5,
+      "displayOnTimeStepSize": 5,
+      "humidityWarningEnabled": true
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/DisplayConfiguration"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Thermostat",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "childLockState",
+      "childLock": "OFF"
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/Thermostat"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 24.6
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureOffset",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "temperatureOffsetState",
+      "offset": 0.0,
+      "stepSize": 0.1,
+      "minOffset": -5.0,
+      "maxOffset": 5.0
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/TemperatureOffset"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "deviceId": "hdm:ZigBee:00000000a11ce009",
+    "state": {
+      "@type": "linkingState",
+      "links": [
+        {
+          "state": "CREATED",
+          "profile": "HEATING_ROOM_CONTROL",
+          "from": "hdm:ZigBee:00000000a11ce009",
+          "to": "hdm:ZigBee:00000000a11ce004"
+        }
+      ]
+    },
+    "path": "/devices/hdm:ZigBee:00000000a11ce009/services/Linking"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00A/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ValveTappet",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+    "state": {
+      "@type": "valveTappetState",
+      "value": "VALVE_ADAPTION_SUCCESSFUL",
+      "position": 0,
+      "automaticHydraulicBalanceActive": false,
+      "thresholdForIgnoringValve": 5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00A/services/ValveTappet"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+    "state": {
+      "@type": "linkingState"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00A/services/Linking"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Thermostat",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+    "state": {
+      "@type": "childLockState",
+      "childLock": "OFF"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00A/services/Thermostat"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 23.3
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00A/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureOffset",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+    "state": {
+      "@type": "temperatureOffsetState",
+      "offset": 0.0,
+      "stepSize": 0.1,
+      "minOffset": -3.5,
+      "maxOffset": 3.5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00A/services/TemperatureOffset"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "SilentMode",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00A",
+    "state": {
+      "@type": "silentModeState",
+      "mode": "MODE_SILENT"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00A/services/SilentMode"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "SilentMode",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+    "state": {
+      "@type": "silentModeState",
+      "mode": "MODE_NORMAL"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00B/services/SilentMode"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureOffset",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+    "state": {
+      "@type": "temperatureOffsetState",
+      "offset": 0.0,
+      "stepSize": 0.1,
+      "minOffset": -3.5,
+      "maxOffset": 3.5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00B/services/TemperatureOffset"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "ValveTappet",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+    "state": {
+      "@type": "valveTappetState",
+      "value": "VALVE_ADAPTION_SUCCESSFUL",
+      "position": 0,
+      "automaticHydraulicBalanceActive": false,
+      "thresholdForIgnoringValve": 5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00B/services/ValveTappet"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "TemperatureLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+    "state": {
+      "@type": "temperatureLevelState",
+      "temperature": 20.5
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00B/services/TemperatureLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00B/services/BatteryLevel"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+    "state": {
+      "@type": "linkingState"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00B/services/Linking"
+  },
+  {
+    "@type": "DeviceServiceData",
+    "id": "Thermostat",
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE00B",
+    "state": {
+      "@type": "childLockState",
+      "childLock": "OFF"
+    },
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE00B/services/Thermostat"
+  }
+]

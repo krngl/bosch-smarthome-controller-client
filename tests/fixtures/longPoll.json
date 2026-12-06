@@ -1,0 +1,121 @@
+[
+  {
+    "path": "/devices/roomClimateControl_hz_3/services/RoomClimateControl",
+    "operations": [
+      "endVentilation",
+      "endAwayMode",
+      "incrementSetpointTemperature",
+      "startAwayMode",
+      "decrementSetpointTemperature",
+      "endCustomDuration",
+      "startCustomDuration"
+    ],
+    "@type": "DeviceServiceData",
+    "id": "RoomClimateControl",
+    "state": {
+      "summerMode": false,
+      "away": false,
+      "@type": "climateControlState",
+      "setPointTemperatureOffsetActiveValue": 0,
+      "nextSetPointTemperatureChange": "2026-12-05T23:00:00Z",
+      "nextChange": {
+        "nextSetPointTemperatureChange": "2026-12-05T23:00:00Z",
+        "nextOperationMode": "AUTOMATIC",
+        "nextSetpointTemperature": 20
+      },
+      "boostMode": false,
+      "supportsBoostMode": true,
+      "activeScheduleId": "00000000-0000-4000-8000-000000000001",
+      "operationMode": "AUTOMATIC",
+      "hasDemand": false,
+      "low": false,
+      "setPointTemperatureOffset": 0,
+      "setpointTemperature": 21,
+      "ventilationMode": false,
+      "roomControlMode": "HEATING",
+      "isSetPointTemperatureOffsetActive": false
+    },
+    "deviceId": "roomClimateControl_hz_3",
+    "faults": {
+      "entries": [
+        {
+          "source": {
+            "rootDeviceId": "00-00-5e-00-53-01",
+            "deviceServiceId": "NONE",
+            "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE003"
+          },
+          "type": "DEVICE_UNAVAILABLE",
+          "category": "WARNING"
+        },
+        {
+          "source": {
+            "rootDeviceId": "00-00-5e-00-53-01",
+            "deviceServiceId": "NONE",
+            "deviceId": "hdm:ZigBee:00000000a11ce009"
+          },
+          "type": "DEVICE_UNAVAILABLE",
+          "category": "WARNING"
+        }
+      ]
+    }
+  },
+  {
+    "rootDeviceId": "00-00-5e-00-53-01",
+    "@type": "device",
+    "supportedProfiles": [],
+    "profile": "REGULAR_WINDOW",
+    "installationTimestamp": 1739994661999,
+    "deviceServiceIds": ["CommunicationQuality", "ShutterContact", "BatteryLevel", "Bypass"],
+    "roomId": "hz_3",
+    "manufacturer": "BOSCH",
+    "serial": "00000000A11CE001",
+    "name": "Radiator II",
+    "deviceModel": "SWD2_DUAL",
+    "id": "hdm:ZigBee:00000000a11ce001",
+    "childDeviceIds": [],
+    "status": "UNDEFINED"
+  },
+  {
+    "path": "/devices/hdm:ZigBee:00000000a11ce001/services/BatteryLevel",
+    "@type": "DeviceServiceData",
+    "id": "BatteryLevel",
+    "deviceId": "hdm:ZigBee:00000000a11ce001"
+  },
+  {
+    "deleted": true,
+    "@type": "message",
+    "flags": [],
+    "id": "00000000-0000-4000-8000-000000000001",
+    "timestamp": 0
+  },
+  {
+    "path": "/devices/hdm:ZigBee:00000000a11ce004/services/Linking",
+    "@type": "DeviceServiceData",
+    "id": "Linking",
+    "state": {
+      "@type": "linkingState",
+      "links": [
+        {
+          "profile": "HEATING_ROOM_CONTROL",
+          "from": "hdm:ZigBee:00000000a11ce004",
+          "state": "CREATED",
+          "to": "hdm:ZigBee:00000000a11ce009"
+        }
+      ]
+    },
+    "deviceId": "hdm:ZigBee:00000000a11ce004"
+  },
+  {
+    "path": "/devices/hdm:HomeMaticIP:3014F711A0000000000CE002/services/ValveTappet",
+    "@type": "DeviceServiceData",
+    "id": "ValveTappet",
+    "state": {
+      "@type": "valveTappetState",
+      "thresholdForIgnoringValve": 5,
+      "position": 0,
+      "value": "RUN_TO_START_POSITION",
+      "automaticHydraulicBalanceActive": false
+    },
+    "deviceId": "hdm:HomeMaticIP:3014F711A0000000000CE002"
+  }
+]
