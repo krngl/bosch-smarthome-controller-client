@@ -11,11 +11,11 @@
     "build/src/**"
   ],
   "dependencies": {
-    "axios": "1.20.0",
+    "axios": "1.22.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@jest/globals": "30.5.2",
     "@tsconfig/node26": "26.0.2",
     "@types/jest": "30.0.0",
